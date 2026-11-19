@@ -33,7 +33,7 @@ module.exports = {
     announcementBar: {
       id: 'support_us',
       content:
-        'Ingress NGINX went End-of-Life in <a href="https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/">March 2026</a>. Starting with v1.36, Traefik is the default for new clusters. For existing clusters, see our <a href="/rke2-doc-whitestack/reference/ingress_migration">Migration Guide</a>.',
+        'Ingress NGINX went End-of-Life in <a href="https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/">March 2026</a>. Starting with v1.36, Traefik is the default for new clusters. For existing clusters, see our <a href="/whitecruiser-rke2/reference/ingress_migration">Migration Guide</a>.',
       backgroundColor: '#ec7a3c',
       textColor: '#141419',
       isCloseable: true,
