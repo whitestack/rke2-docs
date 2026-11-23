@@ -4,7 +4,7 @@ module.exports = {
   title: 'WhiteCruiser RKE2',
   tagline: '',
   url: 'https://customers.whitestack.com',
-  baseUrl: '/rke2-doc-whitestack/',
+  baseUrl: '/whitecruiser-rke2/',
   favicon: 'img/favicon.ico',
   organizationName: 'whitestack', // Usually your GitHub org/user name.
   projectName: 'rke2-docs', // Usually your repo name.
@@ -44,22 +44,7 @@ module.exports = {
         alt: 'RKE2',
         src: 'img/logo-rke2-whitestack.svg',
       },
-      items: [
-        {
-          type: 'search',
-          position: 'right',
-        },
-        {
-          type: "localeDropdown",
-          position: "right",
-        },
-        {
-          to: 'https://github.com/rancher/rke2',
-          label: 'GitHub',
-          position: 'right',
-          className: 'navbar__icon navbar__github',
-        },
-      ],
+      items: [],
     },
     footer: {
       style: 'dark',
