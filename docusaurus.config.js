@@ -23,20 +23,8 @@ module.exports = {
   },
   themeConfig: {
     colorMode: {
-      // "light" | "dark"
       defaultMode: "light",
-
-      // Hides the switch in the navbar
-      // Useful if you want to support a single color mode
       disableSwitch: false,
-    },
-    announcementBar: {
-      id: 'support_us',
-      content:
-        'Ingress NGINX went End-of-Life in <a href="https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/">March 2026</a>. Starting with v1.36, Traefik is the default for new clusters. For existing clusters, see our <a href="/whitecruiser-rke2/reference/ingress_migration">Migration Guide</a>.',
-      backgroundColor: '#ec7a3c',
-      textColor: '#141419',
-      isCloseable: true,
     },
     navbar: {
       title: "",
@@ -49,7 +37,6 @@ module.exports = {
     footer: {
       style: 'dark',
       links: [],
-      copyright: `Copyright © ${new Date().getFullYear()} Whitestack. All Rights Reserved.`,
     },
   },
   presets: [
@@ -60,12 +47,9 @@ module.exports = {
           routeBasePath: '/', // Serve the docs at the site's root
           /* other docs plugin options */
           sidebarPath: require.resolve('./sidebars.js'),
-          showLastUpdateTime: true,
-          editUrl: 'https://github.com/whitestack/rke2-docs/edit/main/',
           exclude: ['migration.md'],
         },
-        blog: false, // Optional: disable the blog plugin
-        // ...
+        blog: false,
         theme: {
           customCss: [require.resolve("./src/css/custom.css")],
         },

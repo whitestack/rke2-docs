@@ -3,7 +3,8 @@
 REPO="us-east1-docker.pkg.dev/whitestack-public-docs/whitestack-public-docs"
 NAME="whitecruiser-rke2"
 DOCKERFILE=Dockerfile
-TAG="$(date -u +%Y%m%d-%H%M%S)"
+# TAG="$(date -u +%Y%m%d-%H%M%S)"
+TAG="PROD"
 
 yarn build
 
